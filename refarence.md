@@ -1,2 +1,12 @@
-viewを重ねる
-http://php6.jp/android/2013/01/17/%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%82%92%E9%87%8D%E3%81%AD%E3%81%A6%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B/
+*レイアウトを別ファイルで定義する方法
+ http://blog.global-eng.co.jp/android/2011/03/04/%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%82%92%E5%88%A5%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%A7%E5%AE%9A%E7%BE%A9%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95/
+
+*viewを重ねる
+ http://php6.jp/android/2013/01/17/%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%82%92%E9%87%8D%E3%81%AD%E3%81%A6%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B/
+
+*Navigatoin drawer
+ http://y-anz-m.blogspot.jp/2013/05/android-navigation-drawer.html
+ http://techbooster.org/android/application/16318/
+
+*Navigatoin drawer(actionbarなし)
+ http://stackoverflow.com/questions/30961326/navigation-drawer-without-actionbar-android
