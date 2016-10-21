@@ -1,3 +1,6 @@
+*Android StudioでAPKファイルを作成
+http://blog.digiat.net/?p=1605
+
 *「Androidオープンソースライブラリ徹底活用」で紹介されているライブラリ
 http://qiita.com/matsu911/items/28198f95026e00df73d1
 
