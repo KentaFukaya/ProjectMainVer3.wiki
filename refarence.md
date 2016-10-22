@@ -20,6 +20,6 @@ https://github.com/moritz-wundke/android-page-curl
 *Navigatoin drawer(actionbarなし)
  http://stackoverflow.com/questions/30961326/navigation-drawer-without-actionbar-android
 
---------------google map--------------
-*markerの色を変える
+--------------google map--------------\n
+*markerの色を変える\n
 https://developers.google.com/maps/documentation/android-api/marker?hl=ja
