@@ -30,3 +30,10 @@
 
 * 文字列からリソースidを取得する
  * http://qiita.com/t-kashima/items/9462af782fb5f1a2a7da
+
+* フルスクリーン
+ * http://www.adakoda.com/android/000156.html
+
+* 【AndroidStudio】タイトルバーを非表示にする
+ * http://qiita.com/Mocacamo/items/9849d5590d2109eaf4b8
+
