@@ -19,7 +19,13 @@
 
 * Navigatoin drawer(actionbarなし)
   * http://stackoverflow.com/questions/30961326/navigation-drawer-without-actionbar-android
-
---------------google map--------------
+## google map
 * markerの色を変える
   * https://developers.google.com/maps/documentation/android-api/marker?hl=ja
+
+## nomal movie
+* how to play video form assets
+ * http://stackoverflow.com/questions/11356601/android-how-to-play-video-from-assets
+
+* 文字列からリソースidを取得する
+ * http://qiita.com/t-kashima/items/9462af782fb5f1a2a7da
