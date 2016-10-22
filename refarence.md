@@ -19,6 +19,7 @@
 
 * Navigatoin drawer(actionbarなし)
   * http://stackoverflow.com/questions/30961326/navigation-drawer-without-actionbar-android
+
 ## google map
 * markerの色を変える
   * https://developers.google.com/maps/documentation/android-api/marker?hl=ja
