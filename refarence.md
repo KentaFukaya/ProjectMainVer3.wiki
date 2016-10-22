@@ -19,6 +19,9 @@
 
 * Navigatoin drawer(actionbarなし)
   * http://stackoverflow.com/questions/30961326/navigation-drawer-without-actionbar-android
+## home
+ * Android縦画面固定
+  * http://qiita.com/yasumodev/items/44f7fd84a58b709a0349
 
 ## google map
 * markerの色を変える
