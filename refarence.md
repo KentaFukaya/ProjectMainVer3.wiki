@@ -25,6 +25,12 @@
   * https://developers.google.com/maps/documentation/android-api/marker?hl=ja
 
 ## nomal movie
+* VideoView
+ * https://developer.android.com/reference/android/widget/VideoView.html#setOnCompletionListener(android.media.MediaPlayer.OnCompletionListener)
+
+* Listener (or handler) for video finish
+ * http://stackoverflow.com/questions/1847818/listener-or-handler-for-video-finish
+
 * how to play video form assets
  * http://stackoverflow.com/questions/11356601/android-how-to-play-video-from-assets
 
