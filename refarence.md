@@ -1,3 +1,6 @@
+## git 
+ *【git】git addを取り消す
+  * http://tweeeety.hateblo.jp/entry/2015/06/10/212631
 ## home
  * Android縦画面固定
   * http://qiita.com/yasumodev/items/44f7fd84a58b709a0349
@@ -52,3 +55,6 @@
 
 * Android Studioで覚えておくと便利なこと
  * http://qiita.com/sugoi_wada/items/db449d5cbb5c83cb586c
+
+* Android Studio 2.2 Preview - New UI Designer & Constraint Layout(apkanalyzer)
+  * http://android-developers.blogspot.jp/2016/05/android-studio-22-preview-new-ui.html
