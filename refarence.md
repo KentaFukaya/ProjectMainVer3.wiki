@@ -40,6 +40,7 @@
 ## git 
  * 【git】git addを取り消す
   * http://tweeeety.hateblo.jp/entry/2015/06/10/212631
+
 ## Android Studio
 
 * Android Studioで覚えておくと便利なこと
