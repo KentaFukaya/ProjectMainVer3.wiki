@@ -38,20 +38,20 @@
   * http://stackoverflow.com/questions/30961326/navigation-drawer-without-actionbar-android
 
 ## git 
- * 【git】git addを取り消す
+ * 【git】git addを取り消す(2016/10/26)
   * http://tweeeety.hateblo.jp/entry/2015/06/10/212631
 
 ## Android Studio
+* Android StudioでAPKファイルを作成
+  * http://blog.digiat.net/?p=1605
 
-* Android Studioで覚えておくと便利なこと
+* Android Studioで覚えておくと便利なこと(2016/10/26)
  * http://qiita.com/sugoi_wada/items/db449d5cbb5c83cb586c
 
-* Android Studio 2.2 Preview - New UI Designer & Constraint Layout(apkanalyzer)
+* Android Studio 2.2 Preview - New UI Designer & Constraint Layout(apkanalyzer) (2016/10/26)
   * http://android-developers.blogspot.jp/2016/05/android-studio-22-preview-new-ui.html
 
 ## その他
-* Android StudioでAPKファイルを作成
-  * http://blog.digiat.net/?p=1605
 
 * 「Androidオープンソースライブラリ徹底活用」で紹介されているライブラリ
   * http://qiita.com/matsu911/items/28198f95026e00df73d1
