@@ -15,6 +15,9 @@
 * viewを重ねる
   * http://php6.jp/android/2013/01/17/%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%82%92%E9%87%8D%E3%81%AD%E3%81%A6%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B/
 
+* オプションメニューの使い方 / Getting Started
+ * http://techbooster.jpn.org/andriod/ui/8388/
+
 ## nomal movie
 * VideoView
  * https://developer.android.com/reference/android/widget/VideoView.html#setOnCompletionListener(android.media.MediaPlayer.OnCompletionListener)
