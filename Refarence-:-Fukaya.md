@@ -3,7 +3,10 @@
   * http://qiita.com/yasumodev/items/44f7fd84a58b709a0349
 
 ## google map
-* Camera Update Factory
+* SlidingDrawer over GoogleMap(2016/10/29)
+ * http://stackoverflow.com/questions/15432961/slidingdrawer-over-googlemap/16231935#16231935
+
+* Camera Update Factory(2016/10/29)
  * https://developers.google.com/android/reference/com/google/android/gms/maps/CameraUpdateFactory?hl=ja
 
 * markerの色を変える
