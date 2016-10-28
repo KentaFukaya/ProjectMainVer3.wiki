@@ -3,6 +3,9 @@
   * http://qiita.com/yasumodev/items/44f7fd84a58b709a0349
 
 ## google map
+* Camera Update Factory
+ * https://developers.google.com/android/reference/com/google/android/gms/maps/CameraUpdateFactory?hl=ja
+
 * markerの色を変える
   * https://developers.google.com/maps/documentation/android-api/marker?hl=ja
 
