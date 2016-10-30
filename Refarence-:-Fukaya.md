@@ -1,6 +1,9 @@
 ## home
- * Android縦画面固定
-  * http://qiita.com/yasumodev/items/44f7fd84a58b709a0349
+* Android縦画面固定
+ * http://qiita.com/yasumodev/items/44f7fd84a58b709a0349
+## ListView
+*リストビュー(ListView)を使用するには
+ * http://www.adakoda.com/android/000077.html
 
 ## google map
 * SlidingDrawer over GoogleMap(2016/10/29)
