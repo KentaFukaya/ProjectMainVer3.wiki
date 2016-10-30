@@ -6,6 +6,9 @@
 * リストビュー(ListView)を使用するには(20161030)
  * http://www.adakoda.com/android/000077.html
 
+* 第二回 ListViewと独自Adapterについて
+ * http://qiita.com/yu_eguchi/items/65311af1c9fc0bff0cb0
+
 ## google map
 * SlidingDrawer over GoogleMap(2016/10/29)
  * http://stackoverflow.com/questions/15432961/slidingdrawer-over-googlemap/16231935#16231935
