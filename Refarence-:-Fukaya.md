@@ -1,8 +1,9 @@
 ## home
 * Android縦画面固定
  * http://qiita.com/yasumodev/items/44f7fd84a58b709a0349
+
 ## ListView
-*リストビュー(ListView)を使用するには
+*リストビュー(ListView)を使用するには(20161030)
  * http://www.adakoda.com/android/000077.html
 
 ## google map
