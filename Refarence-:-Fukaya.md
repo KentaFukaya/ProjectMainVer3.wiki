@@ -78,3 +78,6 @@
 * レイアウトを別ファイルで定義する方法
   * http://blog.global-eng.co.jp/android/2011/03/04/%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%82%92%E5%88%A5%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%A7%E5%AE%9A%E7%BE%A9%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95/
 
+* mixi-inc / Android Traing
+ * https://github.com/mixi-inc/AndroidTraining
+
