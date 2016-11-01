@@ -31,6 +31,9 @@
 * オプションメニューの使い方 / Getting Started
  * http://techbooster.jpn.org/andriod/ui/8388/
 
+* ListViewに透過pngを設定したImageButtonを配置したときの問題
+ * http://buchi.hatenablog.com/entry/2015/02/06/101829
+
 ## nomal movie
 * VideoView
  * https://developer.android.com/reference/android/widget/VideoView.html#setOnCompletionListener(android.media.MediaPlayer.OnCompletionListener)
