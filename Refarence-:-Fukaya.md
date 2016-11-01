@@ -2,6 +2,9 @@
 * Android縦画面固定
  * http://qiita.com/yasumodev/items/44f7fd84a58b709a0349
 
+* android ImageView で縦横比を固定して拡大縮小するには？
+ * http://falco.sakura.ne.jp/tech/2012/11/android-imageview-%E3%81%A7%E7%B8%A6%E6%A8%AA%E6%AF%94%E3%82%92%E5%9B%BA%E5%AE%9A%E3%81%97%E3%81%A6%E6%8B%A1%E5%A4%A7%E7%B8%AE%E5%B0%8F%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF%EF%BC%9F/
+
 ## ListView
 * リストビュー(ListView)を使用するには(20161030)
  * http://www.adakoda.com/android/000077.html
