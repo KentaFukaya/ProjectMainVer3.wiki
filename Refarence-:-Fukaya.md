@@ -1,3 +1,10 @@
+## SE
+* Android勉強会 vol.2 効果音付きクイズアプリの開発
+ * http://qiita.com/InoueDaiki/items/131a3ac79c5ca26323de
+
+* [Android] SoundPool で効果音を鳴らしてみる
+ * https://akira-watson.com/android/soundpool.html
+
 ## home
 * Android縦画面固定
  * http://qiita.com/yasumodev/items/44f7fd84a58b709a0349
