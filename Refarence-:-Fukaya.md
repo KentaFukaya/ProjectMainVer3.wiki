@@ -22,6 +22,9 @@
 * 第二回 ListViewと独自Adapterについて
  * http://qiita.com/yu_eguchi/items/65311af1c9fc0bff0cb0
 
+* Android　端までスクロールしたときのエフェクトを消す
+ * http://archive.fo/yb1PL#selection-345.1-345.30
+
 ## google map
 * SlidingDrawer over GoogleMap(2016/10/29)
  * http://stackoverflow.com/questions/15432961/slidingdrawer-over-googlemap/16231935#16231935
